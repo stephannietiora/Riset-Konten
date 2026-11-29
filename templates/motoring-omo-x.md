@@ -113,6 +113,19 @@ scripts/motoring_fx.sh klip.mp4 hasil.mp4 1.8 day 1
 scripts/motoring_fx.sh klip_malam.mp4 hasil_malam.mp4 2.0 night 0
 ```
 
+### Auto-edit banyak klip → 1 video 30–60 detik
+
+```bash
+python3 scripts/auto_edit.py klip1.mp4 klip2.mp4 klip3.mp4 -o hasil.mp4 \
+    --durasi 45 --look day --speed 1.8 --teks "Motor listrik tapi ngacir" [--musik lagu.mp3] [--rencana]
+```
+
+- Tiap klip dinilai per detik (gerakan, ketajaman, terang); bagian gelap/blur/goyang parah dibuang.
+- Satu klip boleh dipotong jadi beberapa bagian (awal/tengah/akhir).
+- Potongan terbaik jadi **HOOK** di awal, sisanya urut sesuai urutan klip.
+- Tanpa musik → suara angin + whoosh di tiap pergantian shot. Dengan `--musik` → durasi shot dipaskan ke beat.
+- `--rencana` cuma menampilkan daftar potongan tanpa render (buat dicek dulu).
+
 ---
 
 ## 8. Saran tambahan
@@ -126,3 +139,7 @@ scripts/motoring_fx.sh klip_malam.mp4 hasil_malam.mp4 2.0 night 0
 
 ## Log perubahan
 - **v1 (29 Nov 2026):** template awal dari 5 referensi.
+- **v1.1 (29 Nov 2026):** tambah `scripts/auto_edit.py` (auto potong multi-klip, hook, whoosh/beat sync, teks) + opsi potong `SS`/`T` di preset.
+
+## Rencana konten berikutnya
+Seri creator tentang Omo X: modifikasi, perlengkapan (helm, dll.), aksesoris. Template ini jadi dasar gaya visualnya.

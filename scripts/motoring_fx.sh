@@ -3,6 +3,10 @@
 # Pakai: scripts/motoring_fx.sh INPUT OUTPUT [SPEED=1.8] [LOOK=day|night] [SHAKE=1|0]
 set -euo pipefail
 IN="$1"; OUT="$2"; SPEED="${3:-1.8}"; LOOK="${4:-day}"; SHAKE="${5:-1}"
+# Opsional: SS=detik_mulai T=durasi_sumber (env var) untuk ambil potongan saja
+TRIM=()
+[ -n "${SS:-}" ] && TRIM+=(-ss "$SS")
+[ -n "${T:-}" ] && TRIM+=(-t "$T")
 
 # 1. Speed-up + motion blur alami (gabung frame) → kesan ngebut
 SPD="setpts=PTS/${SPEED},fps=60,tmix=frames=3:weights='1 2 1'"
@@ -26,6 +30,6 @@ else
   GRADE="eq=contrast=1.1:brightness=0.02:saturation=1.1:gamma=1.03,colorbalance=rs=-0.03:bs=0.04:rh=0.04:bh=-0.02,selectivecolor=greens=-0.05 0 0.05 -0.08:yellows=0 0 -0.05 0,unsharp=5:5:0.6,vignette=PI/5"
 fi
 
-ffmpeg -hide_banner -y -i "$IN" -an \
+ffmpeg -hide_banner -loglevel error -y "${TRIM[@]}" -i "$IN" -an \
   -vf "${SPD},${FRAME},${SHK},${GRADE},format=yuv420p" \
   -c:v libx264 -preset medium -crf 18 -r 30 "$OUT"
