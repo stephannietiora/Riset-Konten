@@ -84,7 +84,10 @@ Urutan ini disusun biar pria ±170 cm keliatan tinggi/gagah dan warna Aurora Gre
 | **DAY – Clean Cinematic** | Siang/sore | Kontras naik, shadow sedikit teal, highlight hangat, hijau dipertegas, vignette tipis |
 | **NIGHT – City Neon** | Malam | Hitam pekat, highlight lampu hangat, saturasi naik, hijau tetap menyala, vignette lebih kuat |
 
-Kedua look sudah ada di preset `scripts/motoring_fx.sh`.
+| **DUSK – Blue Hour** | Senja / magrib (footage video #1) | Langit biru sinematik, lampu jalan hangat, lime green dipertegas, shadow agak diangkat |
+
+Look day/night ada di `scripts/motoring_fx.sh`; day/dusk/night ada di `scripts/render_plan.py`.
+**Catatan iPhone:** video iPhone itu HDR (HLG) — wajib di-tonemap ke SDR dulu (otomatis di `render_plan.py`), kalau tidak warnanya pucat di Instagram.
 
 ---
 
@@ -140,6 +143,8 @@ python3 scripts/auto_edit.py klip1.mp4 klip2.mp4 klip3.mp4 -o hasil.mp4 \
 ## Log perubahan
 - **v1 (29 Nov 2026):** template awal dari 5 referensi.
 - **v1.1 (29 Nov 2026):** tambah `scripts/auto_edit.py` (auto potong multi-klip, hook, whoosh/beat sync, teks) + opsi potong `SS`/`T` di preset.
+
+- **v1.2 (29 Nov 2026):** tambah look DUSK, tonemap HDR iPhone, dan `scripts/render_plan.py` (edit per shot dari file JSON di `edits/`). Video #1 dibuat dari 13 klip → `edits/omo-x-video1.json`.
 
 ## Rencana konten berikutnya
 Seri creator tentang Omo X: modifikasi, perlengkapan (helm, dll.), aksesoris. Template ini jadi dasar gaya visualnya.
