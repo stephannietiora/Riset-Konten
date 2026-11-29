@@ -1,0 +1,11 @@
+# Rekap Referensi Motoring (29 Nov 2026)
+
+| # | Link | Akun (followers) | Tanggal | Format | Likes | Komentar | Catatan |
+|---|---|---|---|---|---|---|---|
+| 1 | https://www.instagram.com/p/DJq-BoPTxtj/ | @dian_oktaviani06 (13K) | 15 Mei 2025 | Foto | 3,5K | 77 | Touring Yamaha XMAX di Ciwidey; komentar nanya fotografer & gear |
+| 2 | https://www.instagram.com/reel/Df9CiQkzrE1/ | @slickygarage (85K) | 19 Nov 2026 | Reel | 50,6K | 749 | POV kamera 360 motor listrik nyalip; debat keamanan motor senyap |
+| 3 | https://www.instagram.com/reel/DeBQ0tfK7Bc/ | @jenbarangan (409K) | 2 Okt 2026 | Reel | 50,3K | 252 | Tren motor ride Chongqing, endorse travel agent |
+| 4 | https://www.instagram.com/reel/DW8fsc6EoIA/ | @seeshots (211K) | 10 Apr 2026 | Reel | 311,6K | 757 | Tren yang sama; caption panduan (¥299, ±1 jam, via WeChat) |
+| 5 | https://www.instagram.com/reel/DY6yQYGz7_J/ | @xiaoyu_motobike (20K) | 29 Mei 2026 | Reel | 362,4K | 1.746 | Akun penyedia jasa Chongqing; anak kecil di motor, viral global |
+
+Template hasil analisis: [templates/motoring-omo-x.md](../templates/motoring-omo-x.md)
