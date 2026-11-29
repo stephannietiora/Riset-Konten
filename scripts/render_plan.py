@@ -88,10 +88,13 @@ def main():
     parts = []
     for n, s in enumerate(plan["shots"]):
         src = os.path.join(a.dir, s["src"])
+        if "out" in s:                      # durasi output pas (untuk sync beat)
+            s["t"] = round(s["out"] * s.get("speed", 1.0) + 0.15, 3)
         s["_hdr"] = "arib-std-b67" in probe(src, "stream=color_transfer") or "smpte2084" in probe(src, "stream=color_transfer")
         out = os.path.join(tmp, f"s{n:02d}.mp4")
         run(["ffmpeg", "-y", "-v", "error", "-ss", str(s["ss"]), "-t", str(s["t"]), "-i", src, "-an",
-             "-vf", shot_filter(s, look), "-r", "30", "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
+             "-vf", shot_filter(s, look), "-r", "30",
+             *(["-frames:v", str(round(s["out"] * 30))] if "out" in s else []), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         parts.append(out)
         print(f"  shot {n+1:2d}/{len(plan['shots'])}  {s['src']}  {s['ss']}+{s['t']}s  x{s.get('speed',1)}  → {dur(out):.2f}s", flush=True)
     lst = os.path.join(tmp, "l.txt")

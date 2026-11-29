@@ -146,5 +146,12 @@ python3 scripts/auto_edit.py klip1.mp4 klip2.mp4 klip3.mp4 -o hasil.mp4 \
 
 - **v1.2 (29 Nov 2026):** tambah look DUSK, tonemap HDR iPhone, dan `scripts/render_plan.py` (edit per shot dari file JSON di `edits/`). Video #1 dibuat dari 13 klip → `edits/omo-x-video1.json`.
 
+- **v1.3 (29 Nov 2026):** video #1 tanpa teks (permintaan user), plat nomor tidak di-blur, shot di-sync ke beat 120 BPM. Tambah `scripts/make_music.py` → musik original "sound branding" (`assets/audio/omo-x-sound-branding.mp3`, -14 LUFS).
+
+## Preferensi user (tetap dipakai)
+- Plat nomor **tidak** perlu di-blur.
+- Video #1: **tanpa teks** sama sekali. Tanyakan lagi untuk video berikutnya.
+- Audio: pakai lagu (bukan cuma angin); sound branding original untuk IG/TikTok.
+
 ## Rencana konten berikutnya
 Seri creator tentang Omo X: modifikasi, perlengkapan (helm, dll.), aksesoris. Template ini jadi dasar gaya visualnya.
