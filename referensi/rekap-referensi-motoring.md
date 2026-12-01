@@ -15,3 +15,4 @@ Template hasil analisis: [templates/motoring-omo-x.md](../templates/motoring-omo
 | # | Link | Akun | Tanggal | Format | Likes | Komentar | Catatan |
 |---|---|---|---|---|---|---|---|
 | 6 | https://www.instagram.com/reel/DgFIE_OzFKh/ | @rifqyyusuf | 23 Nov 2026 | Reel 86 s, talking head | 1,9K | 2.030 | Edukasi tools AI untuk IG. Selfie 1 take + panel UI animasi di sepertiga atas + subtitle per kata. CTA "komen apapun, gue kirimin link" → komentar > likes. Format cocok buat seri review gear/modif Omo X. |
+| 7 | https://www.instagram.com/reel/DgXJuSYzALt/ | @rifqyyusuf (46K, centang biru) | 30 Nov 2026 | Reel, original audio | 810 | 306 | Kreator sama dengan #6. Claude terhubung ke WhatsApp (ringkas grup, kirim pesan); ada peringatan "bukan API resmi, jangan buat blast". CTA "share & komen apapun → dikirim tutorial". Data diambil umur ±1 hari; video tidak bisa diunduh (rate-limit IG). |
