@@ -9,3 +9,9 @@
 | 5 | https://www.instagram.com/reel/DY6yQYGz7_J/ | @xiaoyu_motobike (20K) | 29 Mei 2026 | Reel | 362,4K | 1.746 | Akun penyedia jasa Chongqing; anak kecil di motor, viral global |
 
 Template hasil analisis: [templates/motoring-omo-x.md](../templates/motoring-omo-x.md)
+
+## Referensi format (non-motor)
+
+| # | Link | Akun | Tanggal | Format | Likes | Komentar | Catatan |
+|---|---|---|---|---|---|---|---|
+| 6 | https://www.instagram.com/reel/DgFIE_OzFKh/ | @rifqyyusuf | 23 Nov 2026 | Reel 86 s, talking head | 1,9K | 2.030 | Edukasi tools AI untuk IG. Selfie 1 take + panel UI animasi di sepertiga atas + subtitle per kata. CTA "komen apapun, gue kirimin link" → komentar > likes. Format cocok buat seri review gear/modif Omo X. |
